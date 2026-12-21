@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<Container version="3">
+    <Name>Removarr</Name>
+    <Repository>tphilippot/removarr:latest</Repository>
+    <Registry>https://hub.docker.com/r/tphilippot/removarr</Registry>
+    <Network>bridge</Network>
+    <Shell>sh</Shell>
+    <Privileged>false</Privileged>
+    <Support>https://github.com/Thomas-Philippot/removarr/issues</Support>
+    <Project>https://github.com/Thomas-Philippot/removarr</Project>
+    <Overview>Removarr allows users of a shared Plex/Jellyfin media library to vote for media to be deleted. Built to work with your existing library and provides a web interface for casting and reviewing votes.</Overview>
+    <Category>MediaApp:Other Tools:</Category>
+    <WebUI>http://[IP]:[PORT:3000]</WebUI>
+    <TemplateURL/>
+    <Icon>https://raw.githubusercontent.com/MROGHUB/unraid-templates/main/Removarr/removarr.png</Icon>
+    <ExtraParams/>
+    <PostArgs/>
+    <CPUset/>
+    <DateInstalled>1797854400</DateInstalled>
+    <DonateText/>
+    <DonateLink/>
+    <Requires>Made available as Unraid template by GitHub MROGHUB. Please support Removarr directly at their repository https://github.com/Thomas-Philippot/removarr and add Extra Argument --restart always if you want to always run or restart</Requires>
+
+    <!-- AppData Configuration -->
+    <Config Name="AppData Directory" Target="/app/config" Default="/mnt/user/appdata/removarr" Mode="rw" Description="Directory for storing Removarr configuration" Type="Path" Display="always" Required="true" Mask="false"/>
+
+    <!-- Media Libraries -->
+    <Config Name="Plex TV" Target="/tv" Default="/mnt/user/tv" Mode="rw" Description="Plex TV library location" Type="Path" Display="always" Required="true" Mask="false"/>
+    <Config Name="Plex Movies" Target="/movies" Default="/mnt/user/movies" Mode="rw" Description="Plex Movies library location" Type="Path" Display="always" Required="true" Mask="false"/>
+
+    <!-- Web GUI Settings -->
+    <Config Name="WebGUI Port" Target="3000" Default="5656" Mode="tcp" Description="Host port for Removarr WebGUI (container port 3000)" Type="Port" Display="always" Required="true" Mask="false"/>
+</Container>
