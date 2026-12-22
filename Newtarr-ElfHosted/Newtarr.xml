@@ -12,7 +12,7 @@
     <Category>Downloaders:MediaApp:Other</Category>
     <WebUI>http://[IP]:[PORT:9705]</WebUI>
     <TemplateURL/>
-    <Icon>https://docs.elfhosted.com/images/logo.png</Icon>
+    <Icon>https://raw.githubusercontent.com/MROGHUB/unraid-templates/main/images/newtarr-icon.png</Icon>
     <ExtraParams/>
     <PostArgs/>
     <CPUset/>
