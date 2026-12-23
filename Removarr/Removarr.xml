@@ -13,7 +13,7 @@
     <WebUI>http://[IP]:[PORT:3000]</WebUI>
     <TemplateURL/>
     <Icon>https://raw.githubusercontent.com/MROGHUB/unraid-templates/main/Removarr/removarr.png</Icon>
-    <ExtraParams/>
+    <ExtraParams>--user 99:100</ExtraParams>
     <PostArgs/>
     <CPUset/>
     <DateInstalled>1797854400</DateInstalled>
