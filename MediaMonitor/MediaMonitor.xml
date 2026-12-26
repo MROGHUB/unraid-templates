@@ -2,11 +2,15 @@
 <Container version="2">
   <Name>MediaMonitor</Name>
   <Repository>ghcr.io/mroghub/mediamonitor:latest</Repository>
+  <Registry>https://github.com/mroghub/mediamonitor</Registry>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
+  <Support>https://github.com/mroghub/mediamonitor/issues</Support>
+  <Project>https://github.com/mroghub/mediamonitor</Project>
   <Overview>One dashboard for your arr apps, torrent clients and Media Preview Generator. Add your apps on the Settings page. Internal network use only.</Overview>
-  <Category>MediaApp:Video Tools:</Category>
+  <Category>Tools:MediaApp:Other:</Category>
   <WebUI>http://[IP]:[PORT:8585]/</WebUI>
+  <Icon/>
   <Config Name="Web port" Target="8585" Default="8585" Mode="tcp" Type="Port" Display="always" Required="true">8585</Config>
   <Config Name="App data" Target="/data" Default="/mnt/user/appdata/mediamonitor" Mode="rw" Type="Path" Display="always" Required="true">/mnt/user/appdata/mediamonitor</Config>
   <Config Name="PUID" Target="PUID" Default="99" Type="Variable" Display="advanced" Required="true">99</Config>
