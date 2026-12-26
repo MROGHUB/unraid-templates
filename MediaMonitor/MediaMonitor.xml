@@ -7,7 +7,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/mroghub/mediamonitor/issues</Support>
   <Project>https://github.com/mroghub/mediamonitor</Project>
-  <Overview>One dashboard for your arr apps, torrent clients and Media Preview Generator. Add your apps on the Settings page. Internal network use only.</Overview>
+  <Overview>A dashboard for your arr apps, torrent clients and Media Preview Generator. Add your apps on the Settings page. Internal network use only.</Overview>
   <Category>Tools:MediaApp:Other:</Category>
   <WebUI>http://[IP]:[PORT:8585]/</WebUI>
   <Icon/>
