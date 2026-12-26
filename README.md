@@ -9,5 +9,5 @@ https://github.com/elfhosted/newtarr
 ***BitMagnet***
 https://github.com/bitmagnet-io/bitmagnet
 
-***Removarr***
-https://github.com/Thomas-Philippot/removarr
+***MediaMonitor***
+https://github.com/MROGHUB/MediaMonitor
